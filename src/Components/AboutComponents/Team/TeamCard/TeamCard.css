@@ -1,0 +1,119 @@
+.team-card{
+border:var(--main-border);
+border-radius: 12px;
+padding: 50px;
+box-shadow: 6px 6px 0px 2px #1E1E1E;
+background: #FFFFFF;
+
+.card-header{
+    margin-bottom: 30px;
+    .profile{
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      
+
+        h4{
+            font-size: 30px;
+            font-weight: 800;
+        }
+      
+    }
+    .email-img{
+        width: 56px;
+        height: 56px ;
+        border-radius: 8px;
+        border: var(--main-border);
+        padding: 16px;
+        background: #FFDECC;
+        color: red;
+
+
+    }
+}
+.card-body{
+border-radius: 12px;
+border:var(--main-border);
+background: #FFF5F0;
+padding: 30px;
+
+.qualification{
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+}
+}
+@media screen and (max-width:1440px)  
+ {
+    .team-card{
+    padding: 40px;
+    box-shadow: 4px 4px 0px 1px #1E1E1E;
+    border-radius: 10px;
+    .card-header{
+        margin-bottom: 24px;
+        .profile{
+        gap: 12px;
+        img{
+             width:80px;
+             height:80px;
+
+        }
+        h4{
+            font-size: 24px;
+         }
+      
+    }
+
+    }
+ 
+        .card-body{
+            border-radius: 10px;
+            padding: 24px;
+            .qualification{
+                font-size: 20px;
+            }
+
+                }
+            }
+
+            }
+  @media screen and (max-width:992px)  
+  {  .team-card{
+    padding: 30px;
+    .card-header{
+        .profile{
+        gap: 10px;
+        img{
+             width:60px;
+             height:60px;
+
+        }
+        h4{
+            font-size:20px;
+         }
+      
+    }
+    .email-img{
+        width: 48px;
+        height: 48px;
+        border-radius: 6px;
+        padding: 14px;
+
+    }
+
+
+  
+ 
+      
+}
+
+  .card-body{
+            padding: 20px;
+
+                }
+        
+        }
+
+  }

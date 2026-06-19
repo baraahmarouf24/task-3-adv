@@ -1,0 +1,22 @@
+.subjects{
+      display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap:50px; 
+
+}
+ @media screen and (max-width:1440px)  
+ {
+    .subjects
+    {
+      gap:40px;
+   
+     
+ }}
+  @media screen and (max-width:992px)  
+ {
+    .subjects
+    {grid-template-columns: 1fr;
+      
+
+    }
+ }

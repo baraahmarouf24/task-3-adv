@@ -1,0 +1,48 @@
+.rooms-gallery
+{ 
+    .filter-btns{        
+        gap: 15px;
+        margin-bottom:300px;
+        flex-wrap: wrap;
+                button{
+            background: #FFFFFF;
+            border: var(--main-border);        
+            border-radius: 8px;
+            padding:14px 20px;
+            transition:all 0.3s ease ;
+            font-weight: 600;
+            &:hover{
+                cursor: pointer;
+                background: #FFEFE5;
+            }
+         &.active{
+            background: #FFEFE5;
+
+         }
+
+        }
+    }
+    
+
+}
+ @media screen and (max-width:1440px)  
+ {.rooms-gallery{
+    .filter-btns{
+          margin-bottom:235px;
+        gap:10px;
+        button{      
+            border-radius: 6px;
+            padding: 10px 16px;
+
+        }
+    }
+ }
+ }
+  @media screen and (max-width:992px)  
+ {.rooms-gallery{
+    .filter-btns{
+          margin-bottom:180px;
+       
+    }
+ }
+ }

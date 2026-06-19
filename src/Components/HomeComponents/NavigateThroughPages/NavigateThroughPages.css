@@ -1,0 +1,122 @@
+.navigate-cards
+{display: grid;
+ grid-template-columns: repeat(2,1fr);
+ gap:40px; 
+
+ .card{
+   
+    text-align: center;
+    background-color: #FFFFFF;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    border: var(--main-border);
+    padding: 80px;
+    border-radius: 12px;
+    .title{
+        font-family: Raleway;
+        font-weight: 700;
+        font-size: 48px;
+    
+    }
+    .admissions-container {
+  text-align: center; 
+  font-family: sans-serif;
+}
+
+.divider {
+  position: relative;
+  width:100%;       
+  height:12px;
+    background: 
+    linear-gradient(to right, #FFBE99 80%, transparent 20%) center top / 79px 5px repeat-x,   
+    linear-gradient(to right, black 80%, transparent 20%) center 50% / 79px 2px repeat-x,   
+    linear-gradient(to right, #FFBE99 80%, transparent 20%) center bottom / 79px 5px repeat-x; 
+
+  margin: 20px auto;  
+}
+
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 20px;       
+  height: 20px;
+  background-color: white; 
+  border:var(--main-border);  
+  border-radius: 50%;     
+  transform: translateY(-50%); 
+  z-index: +1111;
+}
+
+
+.divider::before {
+  left: -6px; 
+}
+
+
+.divider::after {
+  right: -6px;
+}
+
+    p{
+        min-height: 144px;
+    }
+
+
+    
+    .card-btn{
+    border-width: 2px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    gap: 10px;
+    width: 100%;
+    background-color: #FFDECC;
+    border-radius: 10px;
+    border: var(--main-border);
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+    transition: 0.3s;
+    &:hover{
+    background: #FFBE99;
+    cursor: pointer;
+}
+
+    }
+   
+
+
+
+    }
+ }
+
+
+@media screen and (max-width:1440px)  
+{.navigate-cards{
+    .card{
+         padding:60px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+    .title{
+       font-size:34px;
+     
+    }
+    }
+
+}
+
+}
+@media screen and (max-width:992px)  
+{.navigate-cards{
+     grid-template-columns: 1fr;
+    .card{
+         padding:40px;
+   
+    .title{
+       font-size:28px;
+     
+    }
+    }
+
+}
+
+}

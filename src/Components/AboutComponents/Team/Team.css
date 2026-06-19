@@ -1,0 +1,19 @@
+.team{
+     display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 50px;
+}
+@media screen and (max-width:1440px)  
+{
+    .team{
+        gap: 40px;
+
+    }
+  
+}
+  @media screen and (max-width:992px)  
+{
+    .team{
+        grid-template-columns: 1fr;
+    }
+}

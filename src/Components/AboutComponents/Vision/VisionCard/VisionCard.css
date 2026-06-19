@@ -1,0 +1,56 @@
+.vision-card{
+     background: #FFFFFF;
+    padding:60px;
+    border:var(--main-border);
+    border-radius: 12px;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+
+    .card-header{
+        margin-bottom:60px;
+        h2{
+            font-size:48px
+        }
+       
+
+    }
+}
+@media screen and (max-width:1440px)  
+ {.vision-card{
+    padding:50px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+     .card-header{
+        margin-bottom:50px;
+        h2{
+            font-size:38px
+        }
+        img{
+            width: 80px;
+            height: 60px;
+        }
+       
+
+    }
+
+ }
+
+ }
+  @media screen and (max-width:992px)  
+ {.vision-card{
+    padding:40px;
+     .card-header{
+        margin-bottom:40px;
+        h2{
+            font-size:30px
+        }
+        img{
+            width: 50px;
+            height: 50px;
+        }
+       
+
+    }
+
+ }
+
+ }

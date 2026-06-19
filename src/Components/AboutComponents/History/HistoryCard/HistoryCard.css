@@ -1,0 +1,148 @@
+.history-card{
+    display: flex;
+    gap:50px;
+    &:not(:last-child)
+    {
+        margin-bottom: 100px;
+    }
+  
+
+    .year-box{
+        display: flex;
+        align-items: center;
+        border-radius: 12px;
+        border:var(--main-border);
+        padding: 30px 50px;
+        box-shadow: 6px 6px 0px 2px #1E1E1E;
+        gap:20px;
+        position: relative;
+        &::before{
+            content: "";
+            position: absolute;
+            top: 50%;
+            left:-75px;
+            width:20px;
+            height:20px;
+            transform: translateY(-50%);
+            border: var(--main-border);
+            border-radius: 50%;
+            background-color: white;
+            z-index: 66;
+            
+        }
+         &::after{
+            content: "";
+            position: absolute;
+            top: 50%;
+            left:-10px;
+            width:20px;
+            height:20px;
+            transform: translateY(-50%);
+            border: var(--main-border);
+            border-radius: 50%;
+            background-color: white;
+            z-index: 66;
+            
+        }
+        .line-connector{
+            position: absolute;
+            width:75px;
+            height:12px;
+             top: 50%;
+             transform: translatey(-50%);
+             left:-75px;
+             background: 
+    linear-gradient(to bottom, #FFBE99 0%,#FFBE99 40%,black 40%,black 60% ,#FFBE99 60% ,#FFBE99 100%) ;  
+        }
+
+        .year{
+            font-family: Raleway;
+            font-weight: 700;
+            font-size: 68px;
+            color: #1A1A1A;
+
+        }
+    }
+
+    .card-text {
+        .title{
+            margin-bottom: 20px;
+            font-size: 28px;
+
+        }
+    }
+}
+@media screen and (max-width:1440px)  
+{.history-card{
+       &:not(:last-child)
+    {
+        margin-bottom: 80px;
+    }
+    gap: 40px;
+     .year-box{
+        border-radius: 10px;
+        padding: 24px 34px;
+        box-shadow: 4px 4px 0px 1px #1E1E1E;
+      
+
+        img{
+            width: 60px;
+            height: 60px;
+        }
+        .year{
+            font-size: 48px;
+        }
+
+}
+     
+    .card-text {
+        .title{
+            margin-bottom: 16px;
+            font-size: 24px;
+
+        }
+    }
+
+}}
+@media screen and (max-width:992px)  
+{
+    .history-card{
+        
+          &:not(:last-child)
+    {
+        margin-bottom:50px;
+    }
+        flex-direction: column;
+        gap: 30px;
+         .year-box{
+            align-items: center;
+            justify-content: center;
+            padding: 20px 24px;
+              &::before{
+            
+                left:-45px ;
+            }
+            .line-connector{
+                width: 45px;
+                left: -45px;
+            }
+            img{
+                width: 50px;
+                height: 50px;
+            }
+            .year{
+                font-size: 38px;
+            }
+            
+         }
+
+            .card-text {
+        .title{
+            margin-bottom: 12px;
+            font-size: 22px;
+
+        }
+    }
+    }
+
+}

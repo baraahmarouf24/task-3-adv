@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --main-font-color:#262626;
+    --main-border:2px solid #262626;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+body{
+      background-color: #FFF5F0;
+      font-family: "Outfit",sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+     
+}
+
+a{
+    text-decoration: none;
+     color: var(--main-font-color);
+}
+ul li{
+    list-style: none;
+}
+
+p{
+   line-height:150%;
+}
+.container{
+    width:94%;
+    margin: 0 auto;
+    max-width: 1800px;
+    
+    
+}
+
+
+.flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flex-between{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+@media screen and (max-width:1440px)  
+{body{
+    font-size:16px;
+}
+
+}
+@media screen and (max-width:992px)  
+{body{
+    font-size: 14px;
+}
+.container
+    {
+         width: 100%;
+         padding: 0 16px;
+
+    }
+}
+
+

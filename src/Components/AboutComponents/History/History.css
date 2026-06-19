@@ -1,0 +1,56 @@
+.history{
+border: var(--main-border);
+border-radius: 12px;
+padding: 150px;
+background-color:#FFFFFF;
+box-shadow: 6px 6px 0px 2px #1E1E1E;
+
+
+.cards-container{
+    padding-left:80px;
+   position: relative;
+
+   &::before{
+    content:"";
+    position: absolute;
+    left:10px;
+    top:9%;
+   background: 
+    linear-gradient(to right, #FFBE99 0%,#FFBE99 40%,black 40%,black 60% ,#FFBE99 60% ,#FFBE99 100%) ;  
+    width: 12px;
+    bottom:9%;
+   }
+}
+
+}
+@media screen and (max-width:1440px)  
+{.history{
+    padding:100px;
+    box-shadow: 4px 4px 0px 1px #1E1E1E;
+
+
+
+}
+
+}
+@media screen and (max-width:992px)  
+{
+    .history{
+        padding: 50px 20px;
+      
+
+
+       .cards-container{
+        padding-left: 50px;
+        
+          &::before{
+            top:4%;
+            bottom:17%;
+          }
+       
+       
+        
+    }
+    }
+
+}
